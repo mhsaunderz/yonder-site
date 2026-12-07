@@ -1,0 +1,12 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Yonder standalone mark — Y-as-fork-in-the-road + waypoint pin in the crook.
+       Bone #EDE6D6 on Charcoal Ink #1C1B1A, Dusty Clay #C15B3C waypoint dot. -->
+  <rect width="512" height="512" fill="#1C1B1A"/>
+  <g id="letter">
+    <path fill="#EDE6D6" d="M 118 116 L 196 116 L 256 226 L 316 116 L 394 116 L 300 288 L 300 396 L 212 396 L 212 288 Z"/>
+  </g>
+  <g id="accent">
+    <circle cx="256" cy="182" r="27" fill="#C15B3C"/>
+    <circle cx="256" cy="182" r="9.5" fill="#1C1B1A"/>
+  </g>
+</svg>
